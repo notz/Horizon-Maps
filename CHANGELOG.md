@@ -43,6 +43,7 @@ Everything that has changed in Horizon Nav, newest first. Each version lists wha
 - Android Auto at a readable size: at the normal size (100%), the turn card, trip card, speedometer, search bar and buttons on the car screen are now about as big as Android Auto's own buttons and clock. On small and sharp car screens (800×480, 1024×600, 1280×720) that's up to twice as big as before; big 1920×1080 screens stay as they were. If you had already changed Overall size, it's adjusted once so your screen looks the same. Large and Extra large in Settings now match what fits your car's screen, Button size can go down to 50%, and the phone's Speedometer size no longer shrinks the speedometer on the car screen (thanks to CroniX-Business, #681; windrush50, #680; N8-Yue, #629)
 
 - TomTom routes without tolls: with your TomTom key, a toll-free route is now offered next to the normal one when it's worth taking, as Mapbox's routes did (thanks to andretiagogr, #611)
+- Electric cars: the hills in the battery estimate now come from free elevation map pictures instead of 100 spot checks, so they are more detailed, and they are kept on the device: a route seen once online gets its hills offline too
 
 ### Fixed
 - Hill shading: the switch in Settings > 3D now shades hillsides on the OpenStreetMap map (it did nothing there). It needs a connection, and is not shown on satellite or the downloaded map. "3D hills and valleys" still does nothing on this map
